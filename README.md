@@ -5,7 +5,7 @@
 ## 下载与启动
 
 1. 打开 [最新 Release](https://github.com/LineaRf/EAI-Tutor-Study/releases/latest)。
-2. 下载文件名类似 `EAI-Tutor-Study-v1.0.0-Windows-x64.zip` 的运行包，不要下载 GitHub 自动生成的 Source code。
+2. 下载文件名类似 `EAI-Tutor-Study-v1.0.1-Windows-x64.zip` 的运行包，不要下载 GitHub 自动生成的 Source code。
 3. 将 ZIP **完整解压**到可写文件夹。
 4. 双击 `Start-Study.bat`，按提示输入本机被试数字编号。
 5. 浏览器会自动打开实验页面。实验数据仅保存在本机程序目录的 `data` 文件夹中。
@@ -27,7 +27,7 @@
 每个 Release 同时提供 `.sha256` 文件。Windows PowerShell 可运行：
 
 ```powershell
-Get-FileHash .\EAI-Tutor-Study-v1.0.0-Windows-x64.zip -Algorithm SHA256
+Get-FileHash .\EAI-Tutor-Study-v1.0.1-Windows-x64.zip -Algorithm SHA256
 ```
 
 输出应与 `.sha256` 文件中的哈希一致。
